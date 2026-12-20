@@ -1,0 +1,8 @@
+*.gem
+/Gemfile.lock
+/pkg/
+/tmp/
+/vendor/
+/.bundle/
+/coverage/
+.DS_Store
