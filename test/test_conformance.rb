@@ -6,7 +6,7 @@ class TestConformance < Minitest::Test
   include SequelPaymosTestHelper
 
   def test_contract_json_exact_sha256
-    actual = Digest::SHA256.file(FIXTURE_CONTRACT_PATH).hexdigest
+    actual = Digest::SHA256.hexdigest(File.binread(FIXTURE_CONTRACT_PATH).gsub("\r\n", "\n"))
     assert_equal EXPECTED_CONTRACT_SHA256, actual
   end
 

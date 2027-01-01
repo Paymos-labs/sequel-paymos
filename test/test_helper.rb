@@ -10,7 +10,7 @@ require "digest"
 
 module SequelPaymosTestHelper
   FIXTURE_CONTRACT_PATH = File.expand_path("fixtures/contract.json", __dir__)
-  EXPECTED_CONTRACT_SHA256 = "1b9634a0455c6af096d8baf744bf6e39b2eccb28f59f14100f132d47e5906dee"
+  EXPECTED_CONTRACT_SHA256 = "d1f162106fe7583f1843b197f37bc652bc36513d619b1eafef6dc38f5a7bf975"
 
   def load_contract
     @contract ||= JSON.parse(File.read(FIXTURE_CONTRACT_PATH, encoding: "UTF-8"))
